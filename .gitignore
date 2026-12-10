@@ -1,0 +1,7 @@
+preview/
+still-*.png
+audio.wav
+render.log
+__pycache__/
+*.pyc
+nohup.out
